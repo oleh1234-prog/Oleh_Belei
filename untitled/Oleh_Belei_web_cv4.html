@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="sk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>domacna uloha</title>
+    <style>
+        :root{--bg:#f4f7fb;--card:#ffffff;--accent:#3366ff;--muted:#6b7280}
+        *{box-sizing:border-box}
+        body{margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background:var(--bg); color:#111}
+        header{background:linear-gradient(90deg,#1e3a8a,#2563eb); color:white; padding:20px 24px; display:flex; align-items:center; gap:16px}
+        .brand{font-weight:700; font-size:18px; text-transform:uppercase; letter-spacing:1px}
+        .container{max-width:900px;margin:28px auto;padding:0 16px}
+        .card{background:var(--card); border-radius:12px; padding:16px; box-shadow:0 6px 18px rgba(30,41,59,0.08)}
+        h1{margin:0;font-size:20px}
+        .files-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+        .files-list{display:flex;flex-direction:column;gap:10px}
+        .file-row{display:flex;align-items:center;gap:12px;padding:10px;border-radius:10px;border:1px solid #eef2ff}
+        .file-icon{width:44px;height:44px;border-radius:8px;background:#eef2ff;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent)}
+        .file-meta{flex:1;min-width:0}
+        .file-name{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+        .file-desc{font-size:13px;color:var(--muted);margin-top:4px}
+        .file-actions{display:flex;gap:8px}
+        button{background:var(--accent);color:white;border:0;padding:8px 12px;border-radius:8px;cursor:pointer}
+        .btn-ghost{background:transparent;color:var(--accent);border:1px solid rgba(51,102,255,0.12)}
+        input[type=file]{display:none}
+        .muted{color:var(--muted);font-size:13px}
+
+        .buttons-bar {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+        .buttons-bar a {
+            background: #1f1f1f;
+            color: white;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 6px;
+            font-weight: 500;
+            transition: all 0.2s ease;
+            font-size: 14px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .buttons-bar a:hover {
+            background: #333333;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        }
+        .buttons-bar a:active {
+            transform: translateY(0);
+        }
+
+        @media (max-width:600px){
+            header{padding:14px}
+            .brand{font-size:16px}
+            .buttons-bar {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .buttons-bar a {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="brand">osobna webova stranka</div>
+</header>
+<main class="container">
+    <!-- Кнопки для відкриття draw.io файлів -->
+    <div class="buttons-bar">
+        <a href="photo/diag1.drawio.png" target="_blank">draw.io(1)</a>
+        <a href="photo/diag2.drawio.png" target="_blank">draw.io(2)</a>
+        <a href="photo/diag3.drawio.png" target="_blank">draw.io(3)</a>
+        <a href="photo/diag4.drawio.png" target="_blank">draw.io(4)</a>
+    </div>
+
+    <section class="card">
+        <div class="files-title">
+            <div>
+                <h1>domáca úloha</h1>
+                <div class="muted">Діаграми draw.io</div>
+            </div>
+        </div>
+        <div class="files-list" id="filesList">
+            <div class="file-row">
+                <div class="file-icon">📊</div>
+                <div class="file-meta">
+                    <div class="file-name">Блок-схеми алгоритмів</div>
+                    <div class="file-desc">4 діаграми draw.io з алгоритмами</div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+</body>
+</html>
